@@ -1,0 +1,3 @@
+psycopg2==2.9.13
+pwinput==1.0.3
+bcrypt==5.0.0
